@@ -171,3 +171,12 @@ Average Footfall: 0.98
 
 High Traffic Events: 23
 
+## Dataset
+
+Due to hackathon rules, CCTV video files and datasets are not included in this repository.
+
+Place CCTV footage inside:
+
+videos/
+
+before running the pipeline.
