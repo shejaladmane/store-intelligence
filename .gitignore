@@ -1,0 +1,9 @@
+venv/
+videos/
+runs/
+__pycache__/
+*.pyc
+*.mp4
+*.avi
+*.mov
+yolov8n.pt
